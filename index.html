@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#145f9f">
+  <meta name="description" content="KoNi Gas Home Services is a family-run Birmingham heating, plumbing and gas company. Gas Safe registered engineers serving Birmingham and the West Midlands.">
+  <meta property="og:title" content="KoNi Gas Home Services | Heating & Plumbing in Birmingham">
+  <meta property="og:description" content="Family-run heating, plumbing and gas appliance specialists serving Birmingham and the West Midlands.">
+  <meta property="og:type" content="website">
+  <title>KoNi Gas Home Services | Heating & Plumbing in Birmingham</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue: #1766ad;
+      --blue-dark: #104d88;
+      --blue-deep: #0c355b;
+      --blue-soft: #edf5fb;
+      --blue-pale: #f6fafe;
+      --orange: #f15b24;
+      --orange-deep: #bd4210;
+      --orange-soft: #fff1eb;
+      --ink: #172b3c;
+      --muted: #607181;
+      --line: #e2eaf0;
+      --white: #fff;
+      --container: 1180px;
+      --radius: 18px;
+      --shadow: 0 20px 55px rgba(20, 67, 105, .11);
+      --shadow-small: 0 10px 28px rgba(20, 67, 105, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+    body { margin: 0; color: var(--ink); background: #fff; font-family: "DM Sans", Arial, sans-serif; line-height: 1.65; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    .container { width: min(var(--container), calc(100% - 48px)); margin-inline: auto; }
+    .topbar { color: #eaf4fc; background: var(--blue-deep); font-size: .82rem; }
+    .topbar-inner { min-height: 40px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .topbar strong { color: #fff; }
+    .topbar-right { display: flex; gap: 22px; flex-wrap: wrap; }
+    .topbar a:hover { color: #fff; text-decoration: underline; }
+    .site-header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); border-bottom: 1px solid rgba(226,234,240,.9); backdrop-filter: blur(14px); }
+    .nav-wrap { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; flex: 0 0 auto; }
+    .brand img { height: 58px; object-fit: contain; }
+    .brand-words { display: grid; line-height: 1.04; }
+    .brand-name { color: var(--blue-deep); font: 800 1.35rem/1.05 "Manrope", sans-serif; letter-spacing: -.06em; }
+    .brand-sub { margin-top: 6px; color: var(--orange-deep); font-size: .61rem; font-weight: 800; letter-spacing: .19em; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 28px); color: #334b60; font-size: .88rem; font-weight: 700; }
+    .nav-links a { padding: 10px 0; transition: color .18s ease; }
+    .nav-links a:hover { color: var(--orange-deep); }
+    .nav-phone { display: flex; align-items: center; gap: 10px; flex: 0 0 auto; }
+    .phone-disc { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--orange-soft); color: var(--orange-deep); }
+    .nav-phone small { display: block; color: var(--muted); font-size: .67rem; line-height: 1.2; }
+    .nav-phone strong { color: var(--blue-deep); font-size: .93rem; }
+    .menu-toggle, .menu-button { display: none; }
+    h1,h2,h3,h4 { margin: 0; color: var(--blue-deep); font-family: "Manrope", Arial, sans-serif; line-height: 1.12; letter-spacing: -.045em; }
+    h1 { font-size: clamp(2.7rem, 5.3vw, 4.7rem); font-weight: 800; }
+    h2 { font-size: clamp(2rem, 3.7vw, 3.15rem); font-weight: 800; }
+    h3 { font-size: 1.2rem; font-weight: 800; }
+    p { margin: 0; color: var(--muted); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--orange-deep); font-size: .73rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 24px; height: 3px; border-radius: 9px; background: var(--orange); }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 10px; min-height: 54px; padding: 0 23px; border: 1px solid transparent; border-radius: 8px; background: var(--orange-deep); color: #fff; font-weight: 800; box-shadow: 0 8px 20px rgba(189,66,16,.16); transition: transform .2s ease, background .2s ease, box-shadow .2s ease; }
+    .btn:hover { background: #a9360c; transform: translateY(-2px); box-shadow: 0 12px 26px rgba(189,66,16,.22); }
+    .btn-blue { background: var(--blue); box-shadow: 0 8px 20px rgba(23,102,173,.16); }
+    .btn-blue:hover { background: var(--blue-dark); box-shadow: 0 12px 26px rgba(23,102,173,.22); }
+    .btn-outline { border-color: #bfd2e2; background: #fff; color: var(--blue-deep); box-shadow: none; }
+    .btn-outline:hover { border-color: var(--blue); background: var(--blue-soft); color: var(--blue-deep); box-shadow: none; }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; padding: 76px 0 82px; background: linear-gradient(135deg, #f7fbfe 0%, #fff 55%, #fff9f6 100%); }
+    .hero::before { content: ""; position: absolute; top: -250px; right: -155px; width: 570px; height: 570px; border: 1px solid rgba(23,102,173,.08); border-radius: 50%; box-shadow: 0 0 0 55px rgba(23,102,173,.025), 0 0 0 110px rgba(241,91,36,.025); pointer-events: none; }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.04fr .96fr; align-items: center; gap: 62px; }
+    .hero-copy { max-width: 625px; }
+    .hero-kicker { display: inline-flex; align-items: center; gap: 9px; padding: 7px 12px; border: 1px solid #d8e8f4; border-radius: 999px; background: #fff; color: var(--blue-dark); font-size: .76rem; font-weight: 800; box-shadow: 0 5px 15px rgba(20,67,105,.04); }
+    .hero-kicker span { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 4px var(--orange-soft); }
+    .hero h1 { margin: 21px 0 20px; }
+    .hero h1 em { color: var(--blue); font-style: normal; position: relative; white-space: nowrap; }
+    .hero h1 em::after { content: ""; position: absolute; right: 0; bottom: -4px; left: 1px; height: 7px; border-radius: 9px; background: var(--orange); opacity: .8; }
+    .hero-copy > p { max-width: 560px; font-size: 1.06rem; line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .hero-assurance { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 30px; color: #52687a; font-size: .81rem; font-weight: 700; }
+    .assurance-item { display: inline-flex; align-items: center; gap: 8px; }
+    .assurance-tick { width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: var(--blue-soft); color: var(--blue); font-size: .72rem; }
+    .hero-visual { position: relative; min-height: 530px; }
+    .hero-photo { position: absolute; inset: 0 0 35px 38px; overflow: hidden; border-radius: 26px 26px 26px 110px; background: #dce9f3; box-shadow: var(--shadow); }
+    .hero-photo::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(180deg, transparent, rgba(8,37,63,.45)); }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 48% center; }
+    .hero-photo-caption { position: absolute; z-index: 1; right: 25px; bottom: 23px; left: 32px; color: #fff; }
+    .hero-photo-caption strong { display: block; font: 800 1.1rem "Manrope",sans-serif; }
+    .hero-photo-caption span { display: block; margin-top: 3px; color: #e8f2f9; font-size: .8rem; }
+    .gas-card { position: absolute; z-index: 2; top: 32px; left: 0; display: flex; align-items: center; gap: 12px; max-width: 235px; padding: 15px 18px; border: 1px solid rgba(255,255,255,.8); border-radius: 13px; background: #fff; box-shadow: var(--shadow-small); }
+    .gas-card-mark { display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 42px; border-radius: 11px; background: #fff5ca; color: #5a4b00; font-size: .73rem; font-weight: 900; }
+    .gas-card b { display: block; color: var(--blue-deep); font-size: .84rem; line-height: 1.3; }
+    .gas-card small { display: block; margin-top: 4px; color: var(--muted); font-size: .7rem; }
+    .project-float { position: absolute; z-index: 3; right: -22px; bottom: 0; display: flex; align-items: center; gap: 12px; width: 235px; padding: 11px; border: 1px solid var(--line); border-radius: 14px; background: #fff; box-shadow: var(--shadow); }
+    .project-float img { width: 66px; height: 66px; border-radius: 9px; object-fit: cover; }
+    .project-float b { display: block; color: var(--blue-deep); font-size: .82rem; line-height: 1.3; }
+    .project-float span { display: block; margin-top: 5px; color: var(--muted); font-size: .7rem; }
+
+    /* Quick trust row */
+    .proof { position: relative; z-index: 4; margin-top: -1px; padding: 0 0 27px; background: #fff; }
+    .proof-grid { display: grid; grid-template-columns: repeat(4,1fr); border: 1px solid var(--line); border-radius: 15px; background: #fff; box-shadow: var(--shadow-small); }
+    .proof-item { display: flex; align-items: center; gap: 13px; min-height: 99px; padding: 18px 21px; border-right: 1px solid var(--line); }
+    .proof-item:last-child { border-right: 0; }
+    .proof-icon { display: grid !important; place-items: center; flex: 0 0 42px; width: 42px; height: 42px; border-radius: 12px; background: var(--blue-soft); color: var(--blue); font-size: 1.20rem !important; font-weight: 900; }
+    .proof-item:nth-child(even) .proof-icon { background: var(--orange-soft); color: var(--orange-deep); }
+    .proof-item b { display: block; color: var(--blue-deep); font-size: .84rem; line-height: 1.25; }
+    .proof-item span { display: block; margin-top: 4px; color: var(--muted); font-size: .72rem; line-height: 1.4; }
+
+    section { padding: 100px 0; }
+    .section-head { max-width: 690px; margin-bottom: 42px; }
+    .section-head h2 { margin: 14px 0 15px; }
+    .section-head p { max-width: 600px; font-size: .98rem; }
+    .section-head.center { margin-inline: auto; text-align: center; }
+    .section-head.center .eyebrow { justify-content: center; }
+    .section-head.center p { margin-inline: auto; }
+
+    /* Services */
+    .services { background: var(--blue-pale); }
+    .service-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .service-card { position: relative; overflow: hidden; min-height: 242px; padding: 27px 25px 25px; border: 1px solid #e1eaf1; border-radius: 15px; background: #fff; transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
+    .service-card:hover { transform: translateY(-5px); border-color: #c8dceb; box-shadow: var(--shadow-small); }
+    .service-card::after { content: ""; position: absolute; right: -28px; bottom: -55px; width: 140px; height: 140px; border: 1px solid rgba(23,102,173,.07); border-radius: 50%; box-shadow: 0 0 0 18px rgba(23,102,173,.025); }
+    .service-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 23px; }
+    .service-icon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: var(--blue-soft); color: var(--blue); }
+    .service-card:nth-child(2n) .service-icon { background: var(--orange-soft); color: var(--orange-deep); }
+    .service-icon svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .service-index { color: #b7c9d8; font: 800 .78rem "Manrope",sans-serif; letter-spacing: .08em; }
+    .service-card h3 { margin-bottom: 9px; font-size: 1.14rem; }
+    .service-card p { max-width: 315px; font-size: .88rem; line-height: 1.7; }
+    .service-link { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 7px; margin-top: 17px; color: var(--orange-deep); font-size: .82rem; font-weight: 800; }
+    .service-link:hover { color: var(--blue); }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 76px; }
+    .about-visual { position: relative; min-height: 520px; }
+    .about-main { position: absolute; inset: 0 65px 45px 0; width: calc(100% - 65px); height: calc(100% - 45px); border-radius: 20px 20px 95px 20px; object-fit: cover; object-position: center; }
+    .about-project { position: absolute; right: 0; bottom: 0; width: 48%; height: 205px; padding: 8px; border-radius: 15px; background: #fff; box-shadow: var(--shadow); }
+    .about-project img { width: 100%; height: 100%; border-radius: 10px; object-fit: cover; }
+    .about-callout { position: absolute; top: 30px; right: -13px; padding: 15px 18px; border-radius: 12px; background: var(--orange); color: #fff; box-shadow: var(--shadow-small); }
+    .about-callout b { display: block; font: 800 1.35rem "Manrope",sans-serif; }
+    .about-callout span { font-size: .7rem; font-weight: 700; }
+    .about-copy h2 { margin: 14px 0 18px; }
+    .about-copy p + p { margin-top: 14px; }
+    .tick-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin: 27px 0 30px; padding: 0; list-style: none; }
+    .tick-grid li { display: flex; align-items: flex-start; gap: 9px; color: #3c5366; font-size: .86rem; font-weight: 700; }
+    .tick-grid li::before { content: "✓"; display: grid; place-items: center; flex: 0 0 21px; width: 21px; height: 21px; border-radius: 50%; background: var(--blue-soft); color: var(--blue); font-size: .72rem; }
+
+    /* Credentials */
+    .credentials { padding: 75px 0; background: var(--blue-deep); color: #fff; }
+    .credentials-grid { display: grid; grid-template-columns: .88fr 1.12fr; align-items: center; gap: 60px; }
+    .credentials .eyebrow { color: #ffb18f; }
+    .credentials h2 { margin: 13px 0 15px; color: #fff; font-size: clamp(1.8rem,3vw,2.55rem); }
+    .credentials p { color: #d8e6f1; font-size: .91rem; }
+    .reg-card { display: inline-flex; align-items: center; gap: 12px; margin-top: 24px; padding: 12px 15px; border: 1px solid rgba(255,255,255,.22); border-radius: 10px; background: rgba(255,255,255,.08); color: #fff; }
+    .reg-card-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 8px; background: #f3d43a; color: #1d2832 !important; font-size: .69rem; font-weight: 900; }
+    .reg-card strong { display: block; font-size: .85rem; }
+    .reg-card span { display: block; color: #c3d7e7; font-size: .7rem; }
+    .manufacturer-panel { padding: 27px; border: 1px solid rgba(255,255,255,.18); border-radius: 16px; background: rgba(255,255,255,.07); }
+    .manufacturer-panel h3 { margin-bottom: 15px; color: #fff; font-size: 1rem; letter-spacing: -.02em; }
+    .manufacturer-list { display: flex; flex-wrap: wrap; gap: 9px; }
+    .manufacturer-list span { padding: 9px 12px; border: 1px solid rgba(255,255,255,.2); border-radius: 7px; background: rgba(255,255,255,.08); color: #f2f7fb; font-size: .78rem; font-weight: 700; }
+    .manufacturer-note { margin-top: 15px; color: #b9cede; font-size: .72rem; }
+
+    /* How it works */
+    .process { background: #fff; }
+    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .process-card { position: relative; padding: 29px 27px; border: 1px solid var(--line); border-radius: 15px; background: #fff; }
+    .process-num { display: grid; place-items: center; width: 42px; height: 42px; margin-bottom: 22px; border-radius: 12px; background: var(--orange-soft); color: var(--orange-deep); font: 800 .9rem "Manrope",sans-serif; }
+    .process-card:nth-child(2) .process-num { background: var(--blue-soft); color: var(--blue); }
+    .process-card h3 { margin-bottom: 9px; font-size: 1.08rem; }
+    .process-card p { font-size: .88rem; }
+
+    /* Work */
+    .work { background: var(--blue-pale); }
+    .work-grid { display: grid; grid-template-columns: 1.18fr .82fr .82fr; grid-template-rows: 220px 220px; gap: 15px; }
+    .work-grid figure { position: relative; overflow: hidden; margin: 0; border-radius: 14px; background: #dce8f1; }
+    .work-grid figure:first-child { grid-row: span 2; }
+    .work-grid img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .work-grid figure:hover img { transform: scale(1.05); }
+    .work-grid figure::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent,rgba(10,39,65,.68)); }
+    .work-grid figcaption { position: absolute; z-index: 1; right: 17px; bottom: 15px; left: 17px; color: #fff; font: 700 .85rem "Manrope",sans-serif; }
+
+    /* Reviews */
+    .reviews { background: #fff; }
+    .review-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; }
+    .review-heading .section-head { margin-bottom: 36px; }
+    .trustpilot-summary { display: flex; flex-direction: column; align-items: flex-end; padding-bottom: 42px; text-align: right; }
+    .trustpilot-summary strong { color: var(--blue-deep); font: 800 2rem "Manrope",sans-serif; line-height: 1; }
+    .trustpilot-summary .stars { margin: 7px 0 2px; color: #00a878; letter-spacing: .09em; }
+    .trustpilot-summary span { color: var(--muted); font-size: .72rem; }
+    .review-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+    .review-card { padding: 25px; border: 1px solid var(--line); border-radius: 14px; background: #fff; box-shadow: 0 8px 25px rgba(20,67,105,.04); }
+    .review-card .stars { color: #00a878; font-size: .9rem; letter-spacing: .1em; }
+    .review-card blockquote { margin: 16px 0 22px; color: #354b5d; font-size: .91rem; line-height: 1.75; }
+    .review-by { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+    .review-by b { color: var(--blue-deep); font-size: .8rem; }
+    .review-by span { color: var(--muted); font-size: .68rem; }
+    .review-source { margin-top: 15px; color: var(--muted); font-size: .72rem; }
+    .review-source a { color: var(--blue); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Areas and FAQs */
+    .areas { padding: 54px 0; border-block: 1px solid var(--line); }
+    .areas-inner { display: grid; grid-template-columns: .75fr 1.25fr; gap: 40px; align-items: center; }
+    .areas h2 { margin-top: 10px; font-size: 1.55rem; }
+    .area-tags { display: flex; flex-wrap: wrap; gap: 9px; }
+    .area-tags span { padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: #526778; font-size: .77rem; font-weight: 700; }
+    .faq { background: var(--blue-pale); }
+    .faq-grid { display: grid; grid-template-columns: .78fr 1.22fr; gap: 65px; align-items: start; }
+    .faq-intro h2 { margin: 13px 0 16px; }
+    .faq-intro .btn { margin-top: 24px; }
+    .faq-list details { margin-bottom: 11px; padding: 19px 21px; border: 1px solid var(--line); border-radius: 11px; background: #fff; }
+    .faq-list summary { position: relative; padding-right: 30px; color: var(--blue-deep); font-weight: 800; cursor: pointer; list-style: none; }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after { content: "+"; position: absolute; right: 0; top: -4px; color: var(--orange-deep); font: 700 1.35rem "DM Sans",sans-serif; }
+    .faq-list details[open] summary::after { content: "−"; }
+    .faq-list details p { margin-top: 12px; font-size: .87rem; }
+
+    /* Contact */
+    .contact { background: #fff; }
+    .contact-grid { display: grid; grid-template-columns: .86fr 1.14fr; align-items: start; gap: 65px; }
+    .contact-copy h2 { margin: 13px 0 15px; }
+    .contact-copy > p { margin-bottom: 27px; }
+    .contact-details { display: grid; gap: 17px; }
+    .contact-row { display: flex; align-items: flex-start; gap: 13px; }
+    .contact-icon { display: grid !important; place-items: center; flex: 0 0 43px; width: 43px; height: 43px; border-radius: 12px; background: var(--orange-soft); color: var(--orange-deep); font-size: 1.20rem !important; }
+    .contact-row:nth-child(even) .contact-icon { background: var(--blue-soft); color: var(--blue); }
+    .contact-row b { display: block; color: var(--blue-deep); font-size: .85rem; }
+    .contact-row span, .contact-row a { display: block; color: var(--muted); font-size: .85rem; }
+    .contact-row a:hover { color: var(--orange-deep); }
+    .contact-form { padding: 34px; border: 1px solid #dfe9f1; border-radius: 17px; background: linear-gradient(145deg,#f8fbfe,#f4f8fc); box-shadow: var(--shadow-small); }
+    .contact-form h3 { margin-bottom: 7px; font-size: 1.5rem; }
+    .contact-form > p { margin-bottom: 23px; font-size: .88rem; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    .field { display: flex; flex-direction: column; gap: 7px; }
+    .field.full { grid-column: 1/-1; }
+    .field label { color: #344d62; font-size: .79rem; font-weight: 800; }
+    .field input,.field select,.field textarea { width: 100%; min-height: 49px; padding: 12px 13px; border: 1px solid #d4e0e9; border-radius: 7px; outline: none; background: #fff; color: var(--ink); }
+    .field textarea { min-height: 116px; resize: vertical; }
+    .field input:focus,.field select:focus,.field textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(23,102,173,.12); }
+    .field .btn { cursor: pointer; }
+    .form-note { margin-top: 10px; color: #738391; font-size: .72rem; }
+
+    /* Footer */
+    .footer { padding: 64px 0 23px; background: #0c355b; color: #fff; }
+    .footer-grid { display: grid; grid-template-columns: 1.35fr .8fr 1fr 1.2fr; gap: 38px; padding-bottom: 42px; }
+    .footer .brand-name { color: #fff; }
+    .footer .brand-sub { color: #ff9c73; }
+    .footer .brand img { filter: drop-shadow(0 2px 4px rgba(0,0,0,.18)); }
+    .footer p,.footer a { color: #c7d9e8; font-size: .84rem; }
+    .footer p { max-width: 295px; margin-top: 15px; }
+    .footer h4 { margin-bottom: 15px; color: #fff; font-size: .98rem; letter-spacing: -.01em; }
+    .footer-links { display: grid; gap: 9px; }
+    .footer a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+    .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 19px; border-top: 1px solid rgba(255,255,255,.18); color: #9db6ca; font-size: .72rem; }
+    .floating-call { display: none; }
+    @media (max-width: 1050px) {
+      .nav-links { gap: 14px; font-size: .82rem; }
+      .nav-phone { display: none; }
+      .hero-grid { gap: 35px; }
+      .proof-item { padding: 16px 13px; }
+      .about-grid { gap: 45px; }
+      .credentials-grid { gap: 35px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 760px) {
+      html { scroll-padding-top: 145px; }
+      .container { width: min(100% - 34px, var(--container)); }
+      .topbar-inner { justify-content: center; min-height: 38px; }
+      .topbar-inner > span { display: none; }
+      .topbar-right { justify-content: center; gap: 15px; font-size: .74rem; }
+      .nav-wrap { position: relative; min-height: 76px; flex-wrap: wrap; gap: 8px; padding: 8px 0; }
+      .brand img { width: 44px; height: 49px; }
+      .brand-name { font-size: 1.18rem; }
+      .menu-button { display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; color: var(--blue-deep); background: #fff; font-size: .8rem; font-weight: 800; cursor: pointer; }
+      .menu-button span { display: grid; gap: 4px; }
+      .menu-button i { display: block; width: 16px; height: 2px; border-radius: 2px; background: var(--blue); }
+      .nav-links { display: none; order: 4; width: 100%; padding: 7px 0 13px; flex-direction: column; align-items: stretch; gap: 0; border-top: 1px solid var(--line); }
+      .nav-links a { padding: 10px 4px; border-bottom: 1px solid #edf1f4; }
+      .menu-toggle:checked ~ .nav-links { display: flex; }
+      .hero { padding: 58px 0 55px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 35px; }
+      .hero h1 { max-width: 620px; font-size: clamp(2.55rem, 11vw, 4rem); }
+      .hero-copy > p { font-size: .98rem; }
+      .hero-visual { min-height: 420px; margin: 0 9px 8px 0; }
+      .hero-photo { inset: 0 0 25px 20px; border-radius: 19px 19px 19px 75px; }
+      .gas-card { top: 20px; left: -8px; }
+      .project-float { right: -7px; width: 216px; }
+      .hero-assurance { gap: 11px 16px; }
+      .proof { padding-bottom: 15px; }
+      .proof-grid { grid-template-columns: 1fr 1fr; }
+      .proof-item { min-height: 83px; border-bottom: 1px solid var(--line); }
+      .proof-item:nth-child(2) { border-right: 0; }
+      .proof-item:nth-child(3),.proof-item:nth-child(4) { border-bottom: 0; }
+      .proof-item:nth-child(4) { border-right: 0; }
+      section { padding: 73px 0; }
+      .section-head { margin-bottom: 31px; }
+      .service-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .service-card { min-height: 0; padding: 20px 16px; }
+      .service-top { margin-bottom: 17px; }
+      .service-icon { width: 44px; height: 44px; }
+      .service-card h3 { font-size: 1rem; }
+      .service-card p { font-size: .81rem; }
+      .service-link { margin-top: 13px; font-size: .76rem; }
+      .about-grid,.credentials-grid,.faq-grid,.contact-grid { grid-template-columns: 1fr; gap: 43px; }
+      .about-visual { min-height: 410px; margin: 0 9px 4px 0; }
+      .about-main { inset: 0 45px 35px 0; width: calc(100% - 45px); height: calc(100% - 35px); }
+      .about-project { width: 47%; height: 165px; }
+      .about-callout { top: 18px; right: -8px; padding: 12px 15px; }
+      .tick-grid { grid-template-columns: 1fr 1fr; }
+      .credentials { padding: 65px 0; }
+      .manufacturer-panel { padding: 21px; }
+      .process-grid { grid-template-columns: 1fr; }
+      .process-card { padding: 23px; }
+      .work-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 230px 150px 150px; gap: 10px; }
+      .work-grid figure:first-child { grid-column: 1/-1; grid-row: auto; }
+      .review-heading { align-items: flex-start; flex-direction: column; gap: 0; }
+      .review-heading .section-head { margin-bottom: 14px; }
+      .trustpilot-summary { align-items: flex-start; padding: 0 0 28px; text-align: left; }
+      .review-grid { grid-template-columns: 1fr; }
+      .review-card { padding: 22px; }
+      .areas-inner { grid-template-columns: 1fr; gap: 19px; }
+      .faq-grid { gap: 30px; }
+      .contact-form { padding: 24px 18px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 30px 20px; }
+      .footer-grid > div:first-child { grid-column: 1/-1; }
+      .footer-bottom { flex-direction: column; }
+      .floating-call { position: fixed; z-index: 30; right: 15px; bottom: 15px; display: inline-flex; align-items: center; gap: 8px; padding: 13px 18px; border-radius: 999px; background: var(--orange-deep); color: #fff; box-shadow: 0 9px 24px rgba(0,0,0,.2); font-size: .83rem; font-weight: 800; }
+    }
+    @media (max-width: 420px) {
+      .service-grid { grid-template-columns: 1fr; }
+      .service-card { padding: 22px; }
+      .service-card p { max-width: none; }
+      .hero-visual { min-height: 355px; }
+      .hero-photo { inset: 0 0 20px 12px; }
+      .gas-card { max-width: 205px; padding: 11px 12px; }
+      .gas-card-mark { width: 36px; height: 36px; flex-basis: 36px; }
+      .project-float { width: 195px; }
+      .project-float img { width: 55px; height: 55px; }
+      .tick-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-grid > div:first-child { grid-column: auto; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *,*::before,*::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><strong>Family-run home services</strong> · Birmingham & the West Midlands</span>
+      <div class="topbar-right">
+        <a href="tel:07791375417">07791 375417</a>
+        <a href="mailto:info@konigashomeservices.co.uk">info@konigashomeservices.co.uk</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="KoNi Gas Home Services home">
+        <img src="./assets/img/logo.png" alt="KoNi Gas flame and water logo">
+        
+      </a>
+      <input class="menu-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+      <label class="menu-button" for="nav-toggle"><span><i></i><i></i><i></i></span> Menu</label>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About us</a>
+        <a href="#work">Our work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-phone" href="tel:07791375417"><span class="phone-disc">☎</span><span class="nav-phone-text"><small>Speak to the team</small><strong>07791 375417</strong></span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-kicker"><span></span> Local team · Gas Safe registered</span>
+          <h1>Home comfort,<br><em>handled properly.</em></h1>
+          <p>From a new boiler or heating system to everyday plumbing and gas appliance work, KoNi Gas Home Services brings practical experience and personal service to homes across Birmingham and the West Midlands.</p>
+          <div class="hero-actions">
+            <a class="btn" href="tel:07791375417">Call 07791 375417 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="#contact">Request an enquiry</a>
+          </div>
+          <div class="hero-assurance">
+            <span class="assurance-item"><span class="assurance-tick">✓</span> Family-run business</span>
+            <span class="assurance-item"><span class="assurance-tick">✓</span> Fully insured, as stated by the company</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo">
+            <img src="./assets/img/hero-img.webp" alt="KoNi Gas engineer beside the company's service van">
+            <div class="hero-photo-caption"><strong>Local knowledge. Personal service.</strong><span>Heating, plumbing & gas services in the West Midlands</span></div>
+          </div>
+          <div class="gas-card"><span class="gas-card-mark">GAS<br>SAFE</span><span><b>Gas Safe registered</b><small>Registration no. 587866</small></span></div>
+          <div class="project-float"><img src="./assets/img/hero-sm.webp" alt="A radiator installation by KoNi Gas" loading="lazy"><span><b>Heating installations</b><span>Made for your home</span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof" aria-label="Company credentials">
+      <div class="container proof-grid">
+        <div class="proof-item"><span class="proof-icon">✓</span><span><b>Gas Safe registered</b><span>Registration number 587866</span></span></div>
+        <div class="proof-item"><span class="proof-icon">⌂</span><span><b>Family-run business</b><span>Based in Birmingham</span></span></div>
+        <div class="proof-item"><span class="proof-icon">＋</span><span><b>Thousands of projects</b><span>As stated on the company website</span></span></div>
+        <div class="proof-item"><span class="proof-icon">↗</span><span><b>West Midlands coverage</b><span>Local and surrounding areas</span></span></div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">What we can help with</span>
+          <h2>One team for the essentials of your home.</h2>
+          <p>Explore the heating, plumbing and gas services KoNi Gas Home Services offers to homeowners across Birmingham and the wider West Midlands.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 7h8M8 11h8M8 15h2m4 0h2M9 20v-2m6 2v-2"/></svg></span><span class="service-index">01 / HEATING</span></div>
+            <h3>Boilers & heating systems</h3><p>New gas boiler and heating system installations, upgrades and replacements tailored to your property.</p><a class="service-link" href="#contact">Ask about heating <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16M6 5v5a6 6 0 0 0 12 0V5M12 16v4m-4 0h8"/><path d="M9 10h.01M15 10h.01"/></svg></span><span class="service-index">02 / PLUMBING</span></div>
+            <h3>Plumbing & bathroom work</h3><p>Help with taps, showers, sinks, baths, toilets, kitchen plumbing and bathroom installations.</p><a class="service-link" href="#contact">Discuss plumbing <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 3c2.2 3 4.5 5 4.5 8.5A4.5 4.5 0 0 1 12 16a4.5 4.5 0 0 1-4.5-4.5C7.5 8 9.8 6 12 3Z"/><path d="M12 16v5m-3 0h6"/></svg></span><span class="service-index">03 / GAS</span></div>
+            <h3>Gas appliance fitting</h3><p>Gas appliance installation and related work carried out by appropriately registered engineers.</p><a class="service-link" href="#contact">Enquire about fitting <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon"><svg viewBox="0 0 24 24"><path d="M14 6.5a4.5 4.5 0 0 0-6 6L3 17.5 6.5 21l5-5a4.5 4.5 0 0 0 6-6l-3 3-3-3 3.5-3.5Z"/><path d="m5 19 2-2"/></svg></span><span class="service-index">04 / REPAIRS</span></div>
+            <h3>Call-out & breakdown support</h3><p>Assistance with boiler and heating faults, breakdowns and repairs to existing systems.</p><a class="service-link" href="#contact">Get in touch <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 19V9h12v10M9 9V5h6v4"/><path d="M9 13h.01M12 13h.01M15 13h.01M9 16h.01M12 16h.01M15 16h.01"/></svg></span><span class="service-index">05 / UNDERFLOOR</span></div>
+            <h3>Water underfloor heating</h3><p>Water-based underfloor heating solutions to help create a comfortable, evenly heated home.</p><a class="service-link" href="#contact">Explore your options <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10M9 20v-6h6v6"/><path d="M18 4v4"/></svg></span><span class="service-index">06 / DESIGN</span></div>
+            <h3>Bathroom & home design</h3><p>Thoughtful bathroom design and installations, with practical solutions for your home's needs.</p><a class="service-link" href="#contact">Plan a project <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <img class="about-main" src="./assets/img/hero-img.webp" alt="KoNi Gas Home Services engineer and company van" loading="lazy">
+          <div class="about-project"><img src="./assets/img/about-sm.webp" alt="Boiler installation project photo from KoNi Gas" loading="lazy"></div>
+          <div class="about-callout"><b>Local & family-run</b><span>Based in Birmingham</span></div>
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow">A little about us</span>
+          <h2>Skilled home services, with a personal approach.</h2>
+          <p>KoNi Gas Home Services is a family-run plumbing and heating company based in Birmingham. The business specialises in gas boiler and heating system installations, while also supporting a broad range of plumbing and home service requirements.</p>
+          <p>From a new kitchen, bathroom or fireplace to heating repairs and a new gas heating system, the team aims to offer practical advice and cost-conscious solutions without compromising on workmanship.</p>
+          <ul class="tick-grid">
+            <li>Domestic gas & heating</li>
+            <li>Plumbing installations</li>
+            <li>Heating maintenance</li>
+            <li>Bathroom projects</li>
+          </ul>
+          <a class="btn btn-blue" href="#contact">Talk to KoNi Gas <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="credentials" id="credentials">
+      <div class="container credentials-grid">
+        <div>
+          <span class="eyebrow">Professional credentials</span>
+          <h2>Confidence starts with the right qualifications.</h2>
+          <p>The company states that its heating engineers are Gas Safe registered and fully insured. For gas work, always check the engineer's current registration and the specific categories of work they are qualified to undertake.</p>
+          <a class="reg-card" href="https://www.gassaferegister.co.uk/" target="_blank" rel="noopener"><span class="reg-card-mark">GAS<br>SAFE</span><span><strong>Gas Safe Register</strong><span>Company-listed registration no. 587866</span></span></a>
+        </div>
+        <div class="manufacturer-panel">
+          <h3>Boiler brands the company says it can supply, install and service</h3>
+          <div class="manufacturer-list"><span>Worcester Bosch</span><span>Vaillant</span><span>Viessmann</span><span>Baxi</span><span>Ideal</span><span>Biasi</span><span>Main</span><span>Glow-worm</span><span>Ravenheat</span></div>
+          <p class="manufacturer-note">Brand names are shown as options listed by KoNi Gas Home Services; this section does not imply that every model is suitable for every property.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">A straightforward process</span>
+          <h2>From first conversation to completed work.</h2>
+          <p>Make it easy for customers to understand what happens next and how to get the right advice for their home.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-card"><span class="process-num">01</span><h3>Tell us what you need</h3><p>Call or send an enquiry with a short description of the job, your property and the service you are looking for.</p></article>
+          <article class="process-card"><span class="process-num">02</span><h3>Discuss the solution</h3><p>Talk through the work required, your existing equipment and the options that may suit your home.</p></article>
+          <article class="process-card"><span class="process-num">03</span><h3>Arrange the next step</h3><p>Agree the details and discuss a suitable appointment for your plumbing or heating project.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Work from the KoNi Gas website</span>
+          <h2>Show customers the quality of the work.</h2>
+          <p>A more visual project gallery helps visitors picture what the team can do in their own homes. These images are drawn from the company's existing website.</p>
+        </div>
+        <div class="work-grid">
+          <figure><img src="./assets/img/about-sm.webp" alt="Boiler installation project" loading="lazy"><figcaption>Boiler installation</figcaption></figure>
+          <figure><img src="./assets/img/hero-sm.webp" alt="Modern vertical radiator installation" loading="lazy"><figcaption>Radiator installation</figcaption></figure>
+          <figure><img src="./assets/img/projects.webp" alt="Contemporary bathroom design inspiration" loading="lazy"><figcaption>Bathroom design</figcaption></figure>
+          <figure><img src="./assets/img/hero-sm.webp" alt="Bathroom plumbing work and fittings" loading="lazy"><figcaption>Bathroom plumbing</figcaption></figure>
+          <figure><img src="./assets/img/projects.webp" alt="Laundry and appliance installation inspiration" loading="lazy"><figcaption>Home appliance fitting</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <div class="review-heading">
+          <div class="section-head">
+            <span class="eyebrow">Customer feedback</span>
+            <h2>Good work speaks for itself.</h2>
+            <p>Recent feedback on Trustpilot highlights professional service, clear explanations and helpful heating advice.</p>
+          </div>
+          <div class="trustpilot-summary"><strong>4.8 / 5</strong><span class="stars">★★★★★</span><span>Trustpilot · 50 reviews at time of review</span></div>
+        </div>
+        <div class="review-grid">
+          <article class="review-card"><span class="stars">★★★★★</span><blockquote>“Very professional, reliable, and knowledgeable. He arrived on time, explained everything clearly.”</blockquote><div class="review-by"><b>Nina</b><span>8 September 2026</span></div></article>
+          <article class="review-card"><span class="stars">★★★★★</span><blockquote>“Reliable and knowledgeable boiler engineer. Everything was clearly explained and the work was done efficiently.”</blockquote><div class="review-by"><b>Lukasz Surmacz</b><span>14 November 2025</span></div></article>
+          <article class="review-card"><span class="stars">★★★★★</span><blockquote>“The engineer was very friendly, professional, and extremely thorough. I am very pleased with the service.”</blockquote><div class="review-by"><b>Beata</b><span>3 July 2026</span></div></article>
+        </div>
+        <p class="review-source">Review excerpts reproduced in shortened form from <a href="https://uk.trustpilot.com/review/konigashomeservices.co.uk" target="_blank" rel="noopener">KoNi Gas Home Services on Trustpilot</a>.</p>
+      </div>
+    </section>
+
+    <section class="areas" id="areas">
+      <div class="container areas-inner">
+        <div><span class="eyebrow">Where we work</span><h2>Birmingham and the West Midlands.</h2></div>
+        <div class="area-tags" aria-label="Service areas"><span>Birmingham</span><span>Wolverhampton</span><span>Walsall</span><span>Dudley</span><span>Coventry</span><span>Cannock</span><span>Lichfield</span><span>Sutton Coldfield</span><span>Tamworth</span><span>Redditch</span><span>Solihull</span><span>Bromsgrove</span><span>Halesowen</span><span>Stourbridge</span><span>Kidderminster</span><span>Wythall</span></div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro"><span class="eyebrow">Helpful information</span><h2>Questions before you book?</h2><p>Find a few quick answers about the services and the areas covered by KoNi Gas Home Services.</p><a class="btn btn-blue" href="#contact">Ask the team <span>→</span></a></div>
+        <div class="faq-list">
+          <details><summary>Which areas does KoNi Gas cover?</summary><p>The company is based in Birmingham and lists coverage across the wider West Midlands, including Wolverhampton, Walsall, Dudley, Coventry, Solihull, Redditch, Sutton Coldfield and surrounding towns.</p></details>
+          <details><summary>What heating services are available?</summary><p>The company lists new gas boiler and heating system installations, repairs and servicing, radiator work, water heaters, heating controls, filters and related heating services.</p></details>
+          <details><summary>Can KoNi Gas help with plumbing and bathroom work?</summary><p>Yes. The website lists taps, showers, sinks, baths, toilets, kitchen plumbing, appliance installation, bathroom work and other plumbing services.</p></details>
+          <details><summary>Is KoNi Gas Gas Safe registered?</summary><p>The company's website lists Gas Safe registration number 587866. Customers should verify current registration and the engineer's specific work categories on the official Gas Safe Register.</p></details>
+          <details><summary>How do I request an enquiry?</summary><p>Call 07791 375417 or email info@konigashomeservices.co.uk. The enquiry form on this preview is a front-end demonstration and needs a form handler before it is used on the live website.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <span class="eyebrow">Get in touch</span>
+          <h2>Let's get your home project moving.</h2>
+          <p>Need a boiler, heating, gas appliance or plumbing service? Speak to KoNi Gas Home Services about the work you have in mind.</p>
+          <div class="contact-details">
+            <div class="contact-row"><span class="contact-icon">☎</span><div><b>Call the team</b><a href="tel:07791375417">07791 375417</a></div></div>
+            <div class="contact-row"><span class="contact-icon">✉</span><div><b>Email</b><a href="mailto:info@konigashomeservices.co.uk">info@konigashomeservices.co.uk</a></div></div>
+            <div class="contact-row"><span class="contact-icon">⌖</span><div><b>Business address</b><span>19 Reaside Crescent, Birmingham, B14 6QN</span></div></div>
+            <div class="contact-row"><span class="contact-icon">⌂</span><div><b>Service area</b><span>Birmingham & the West Midlands</span></div></div>
+          </div>
+        </div>
+        <form class="contact-form" action="mailto:info@konigashomeservices.co.uk" method="post" enctype="text/plain">
+          <h3>Send an enquiry</h3><p>Share a few details and let the team know what service you need.</p>
+          <div class="form-grid">
+            <div class="field"><label for="name">Your name *</label><input id="name" name="Name" autocomplete="name" required placeholder="Full name"></div>
+            <div class="field"><label for="phone">Phone number *</label><input id="phone" name="Phone" type="tel" autocomplete="tel" required placeholder="Best contact number"></div>
+            <div class="field"><label for="email">Email address</label><input id="email" name="Email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+            <div class="field"><label for="service">Service required</label><select id="service" name="Service"><option value="">Select a service</option><option>Boiler / heating installation</option><option>Heating repair / breakdown</option><option>Plumbing / bathroom work</option><option>Gas appliance fitting</option><option>Water underfloor heating</option><option>Bathroom / home design</option><option>Other</option></select></div>
+            <div class="field full"><label for="message">Tell us about the job</label><textarea id="message" name="Message" placeholder="Briefly describe what you need help with..."></textarea></div>
+            <div class="field full"><button class="btn btn-blue" type="submit">Send enquiry <span aria-hidden="true">→</span></button><p class="form-note">Preview form: this opens the visitor's email application. Connect a secure form handler before the website goes live.</p></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a class="brand" href="#home"><img src="./assets/img/logo.png" alt="KoNi Gas logo"></a><p>Family-run heating, plumbing and gas appliance specialists based in Birmingham and serving the West Midlands.</p></div>
+        <div><h4>Explore</h4><div class="footer-links"><a href="#about">About us</a><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div></div>
+        <div><h4>Services</h4><div class="footer-links"><a href="#services">Boilers & heating</a><a href="#services">Plumbing & bathrooms</a><a href="#services">Gas appliance fitting</a><a href="#services">Breakdown support</a><a href="#services">Underfloor heating</a></div></div>
+        <div><h4>Contact</h4><div class="footer-links"><a href="tel:07791375417">07791 375417</a><a href="mailto:info@konigashomeservices.co.uk">info@konigashomeservices.co.uk</a><span style="color:#c7d9e8;font-size:.82rem">19 Reaside Crescent<br>Birmingham · B14 6QN</span></div></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 KoNi Gas Home Services. All rights reserved.</span><span>Gas Safe registration no. 587866 · Birmingham, West Midlands</span></div>
+    </div>
+  </footer>
+  <a class="floating-call" href="tel:07791375417" aria-label="Call KoNi Gas Home Services">☎ Call KoNi Gas</a>
+</body>
+</html>
